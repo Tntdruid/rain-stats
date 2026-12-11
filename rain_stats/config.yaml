@@ -1,0 +1,28 @@
+name: Rain Stats
+version: "0.1.0"
+slug: rain_stats
+description: Regnstatistik fra din egen regnmåler – byger, regnintensitet, sæsoner, rekorder og år for år
+url: https://github.com/Tntdruid/rain-stats
+arch:
+  - amd64
+  - aarch64
+init: false
+ingress: true
+homeassistant_api: true
+panel_icon: mdi:weather-pouring
+panel_title: Regnstatistik
+panel_admin: false
+map:
+  - addon_config:rw
+options:
+  rain_entity: sensor.regn
+  rain_day_mm: 1.0
+  shower_gap_hours: 3
+  publish_sensors: true
+  fire_events: true
+schema:
+  rain_entity: str
+  rain_day_mm: float(0,20)
+  shower_gap_hours: int(1,24)
+  publish_sensors: bool
+  fire_events: bool

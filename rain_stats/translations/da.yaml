@@ -1,0 +1,16 @@
+configuration:
+  rain_entity:
+    name: Regnsensor
+    description: Entiteten med nedbør i mm, fx sensor.regn. Både en "regn i dag"-sensor, der nulstilles ved midnat, og en tæller, der bare vokser, virker.
+  rain_day_mm:
+    name: Regnvejrsdag fra (mm)
+    description: Hvor meget regn der skal falde på en dag, før den tæller som regnvejrsdag. DMI bruger 1 mm.
+  shower_gap_hours:
+    name: En byge slutter efter (timer)
+    description: Så mange tørre timer i træk afslutter en byge. Regn med kortere pauser tæller som samme byge.
+  publish_sensors:
+    name: Opret sensorer i Home Assistant
+    description: Laver sensor.rain_stats_* med fx nedbør i dag, denne måned, sæson og år, timer siden regn og den seneste byge, så du kan bruge dem på dashboards og i automationer.
+  fire_events:
+    name: Hændelser ved rekorder
+    description: Sender hændelsen rain_stats_record, når der sættes en rekord (fx årets vådeste dag eller den kraftigste regn) eller det endelig regner efter en tørkeperiode.

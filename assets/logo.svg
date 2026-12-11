@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="0.55" stop-color="#0369a1"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g fill="#ffffff">
+    <circle cx="48" cy="54" r="17"/>
+    <circle cx="70" cy="45" r="21"/>
+    <circle cx="89" cy="58" r="14"/>
+    <rect x="31" y="54" width="72" height="18" rx="9"/>
+  </g>
+  <g fill="#a5f3fc">
+    <path d="M44 82 C44 82 37 92 37 97 a7 7 0 0 0 14 0 C51 92 44 82 44 82Z"/>
+    <path d="M66 86 C66 86 59 96 59 101 a7 7 0 0 0 14 0 C73 96 66 86 66 86Z"/>
+    <path d="M88 82 C88 82 81 92 81 97 a7 7 0 0 0 14 0 C95 92 88 82 88 82Z"/>
+  </g>
+  <g fill="#0369a1" opacity="0.9">
+    <rect x="44" y="60" width="8" height="8" rx="1.5"/>
+    <rect x="56" y="54" width="8" height="14" rx="1.5"/>
+    <rect x="68" y="49" width="8" height="19" rx="1.5"/>
+    <rect x="80" y="57" width="8" height="11" rx="1.5"/>
+  </g>
+</svg>

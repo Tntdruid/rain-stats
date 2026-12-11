@@ -1,0 +1,16 @@
+configuration:
+  rain_entity:
+    name: Rain sensor
+    description: The entity with rain in mm, e.g. sensor.regn. Both a "rain today" sensor that resets at midnight and an ever-growing counter work.
+  rain_day_mm:
+    name: Rain day from (mm)
+    description: How much rain must fall on a day before it counts as a rain day. The Danish Meteorological Institute uses 1 mm.
+  shower_gap_hours:
+    name: A shower ends after (hours)
+    description: This many dry hours in a row end a shower. Rain with shorter breaks counts as the same shower.
+  publish_sensors:
+    name: Create sensors in Home Assistant
+    description: Creates sensor.rain_stats_* with e.g. rain today, this month, season and year, hours since rain and the latest shower, for dashboards and automations.
+  fire_events:
+    name: Events on records
+    description: Fires the rain_stats_record event when a record is set (e.g. the year's wettest day or the heaviest rain) or when it finally rains after a dry spell.
